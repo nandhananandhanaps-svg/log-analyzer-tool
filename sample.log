@@ -1,0 +1,14 @@
+2026-05-19 INFO User login successful from 192.168.1.10
+2026-05-19 INFO File uploaded by user admin
+2026-05-19 ERROR Failed password attempt from 192.168.1.5
+2026-05-19 WARNING Disk usage high on server
+2026-05-19 ERROR Failed password attempt from 192.168.1.5
+2026-05-19 INFO User logout successful
+
+2026-05-19 ERROR Unauthorized access attempt detected from 10.0.0.2
+2026-05-19 INFO Backup completed successfully
+2026-05-19 WARNING CPU usage above 80%
+2026-05-19 ERROR Failed password attempt from 172.16.0.3
+2026-05-19 INFO New user created: testuser
+2026-05-19 ERROR Suspicious login blocked from 192.168.1.5
+2026-05-19 ERROR New attack detected from 8.8.8.8

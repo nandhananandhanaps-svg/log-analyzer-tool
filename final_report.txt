@@ -1,0 +1,13 @@
+SECURITY REPORT
+
+Errors: 6
+Warnings: 2
+Failed Logins: 3
+Alert Level: MEDIUM ⚠️
+
+Top IPs:
+192.168.1.5 -> 3 times
+192.168.1.10 -> 1 times
+10.0.0.2 -> 1 times
+172.16.0.3 -> 1 times
+8.8.8.8 -> 1 times
